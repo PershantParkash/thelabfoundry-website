@@ -185,7 +185,7 @@ export default function HowWeWork() {
             </p>
           </div>
           <a
-            href="#audit"
+            href="/solutions"
             className="shrink-0 rounded-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#7C3AED] to-[#A855F7] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(124,58,237,0.55)] hover:from-[#6D28D9] hover:to-[#9333EA] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C3AED]"
             style={{ fontFamily: "var(--font-jakarta)" }}
           >
